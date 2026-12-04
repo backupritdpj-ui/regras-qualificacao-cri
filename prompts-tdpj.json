@@ -1,5 +1,17 @@
 {
-  "versao": "1.0",
-  "instrucoes": "Preciso que nas analises que tenham divergências de grafia e qualificação, mostre exatamente o trecho que está com este erro, se possivel, com a frase completa. \nNas atas de conselho escolar: Nunca confundi a qualificação da pessoa, na parte da profissão, misturando com o segmento de servidores publicos.",
-  "atualizadoEm": "2026-12-03T19:13:25.447Z"
+  "versao": "1.1",
+  "dicas": [
+    {
+      "id": "d865e598-e9e5-44b3-8a13-37ae1d305c4b",
+      "texto": "Preciso que nas analises que tenham divergências de grafia e qualificação, mostre exatamente o trecho que está com este erro, se possivel, com a frase completa. \nNas atas de conselho escolar: Nunca confundi a qualificação da pessoa, na parte da profissão, misturando com o segmento de servidores publicos.",
+      "adicionadaEm": "2026-12-03T19:13:25.447Z"
+    },
+    {
+      "id": "dica-1796395118648",
+      "texto": "Em casos constituivos leve em consideração a Lei 6.015/76 e o codigo civil brasileiro.\n\nO ESTATUTO DEVE CONTER:\nArt. 46. O registro declarará:\n\nI - a denominação, os fins, a sede, o tempo de duração e o fundo social, quando houver;\n\nII - o nome e a individualização dos fundadores ou instituidores, e dos diretores;\n\nIII - o modo por que se administra e representa, ativa e passivamente, judicial e extrajudicialmente;\n\nIV - se o ato constitutivo é reformável no tocante à administração, e de que modo;\n\nV - se os membros respondem, ou não, subsidiariamente, pelas obrigações sociais;\n\nVI - as condições de extinção da pessoa jurídica e o destino do seu patrimônio, nesse caso.\n\n\ne\n\nArt. 61. Dissolvida a associação, o remanescente do seu patrimônio líquido, depois de deduzidas, se for o caso, as quotas ou frações ideais referidas no parágrafo único do art. 56, será destinado à entidade de fins não econômicos designada no estatuto, ou, omisso este, por deliberação dos associados, à instituição municipal, estadual ou federal, de fins idênticos ou semelhantes.",
+      "adicionadaEm": "2026-12-04T14:38:38.648Z"
+    }
+  ],
+  "instrucoes": "1. Preciso que nas analises que tenham divergências de grafia e qualificação, mostre exatamente o trecho que está com este erro, se possivel, com a frase completa. \nNas atas de conselho escolar: Nunca confundi a qualificação da pessoa, na parte da profissão, misturando com o segmento de servidores publicos.\n\n2. Em casos constituivos leve em consideração a Lei 6.015/76 e o codigo civil brasileiro.\n\nO ESTATUTO DEVE CONTER:\nArt. 46. O registro declarará:\n\nI - a denominação, os fins, a sede, o tempo de duração e o fundo social, quando houver;\n\nII - o nome e a individualização dos fundadores ou instituidores, e dos diretores;\n\nIII - o modo por que se administra e representa, ativa e passivamente, judicial e extrajudicialmente;\n\nIV - se o ato constitutivo é reformável no tocante à administração, e de que modo;\n\nV - se os membros respondem, ou não, subsidiariamente, pelas obrigações sociais;\n\nVI - as condições de extinção da pessoa jurídica e o destino do seu patrimônio, nesse caso.\n\n\ne\n\nArt. 61. Dissolvida a associação, o remanescente do seu patrimônio líquido, depois de deduzidas, se for o caso, as quotas ou frações ideais referidas no parágrafo único do art. 56, será destinado à entidade de fins não econômicos designada no estatuto, ou, omisso este, por deliberação dos associados, à instituição municipal, estadual ou federal, de fins idênticos ou semelhantes.",
+  "atualizadoEm": "2026-12-04T14:38:38.658Z"
 }
