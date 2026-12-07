@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-02T15:33:58.591Z",
+  "ultima_atualizacao": "2026-12-07T15:06:11.884Z",
   "versao": "1.0",
   "instrucoes_adicionais": [
     "nova regra: Ao revisar documentos que recolhem ITBI e for venda de fração ideal do imóvel, verifique rigorosamente se a Certidão de Quitação do ITBI especifica de forma clara e expressa que o recolhimento do imposto refere-se tão somente à fração negociada, e não à totalidade do imóvel. Caso a certidão mencione o imóvel inteiro sem a devida ressalva da fração, aponte o erro imediatamente.",
@@ -261,6 +261,10 @@
     "AL-ESP-OBJ": {
       "ativo": true,
       "observacao": "DIRETRIZ DE ESPECIALIDADE OBJETIVA — CONTRATOS DA CAIXA ECONÔMICA FEDERAL (AL-ESP-OBJ): Na análise de contratos por instrumento particular emitidos pela Caixa Econômica Federal (CEF), NÃO exija e NÃO aponte alerta ou exigência pela ausência de transcrição das medidas perimetrais e confrontações na descrição do imóvel (Quadro D), considerando atendido o Princípio da Especialidade Objetiva desde que constem os dados essenciais de individualização (número da matrícula, lote, quadra, setor, área do terreno e, quando houver, o nome do loteamento). Adicionalmente, valide a área construída conforme a modalidade do contrato: 1) FINANCIAMENTO DE CONSTRUÇÃO (Aquisição de Terreno e Construção / Construção em Terreno Próprio): verifique apenas se consta no contrato a metragem da construção que será edificada, sem exigir que ela já conste averbada na matrícula; 2) IMÓVEL PRONTO / CONCLUÍDO: verifique se a área construída informada no contrato coincide exatamente com a área construída já averbada na matrícula, gerando EXIGÊNCIA caso haja divergência de metragem ou ausência de averbação da construção na matrícula."
+    },
+    "QUAL-DOC-01": {
+      "ativo": false,
+      "motivo_desativacao": "DIRETRIZ DE QUALIFICAÇÃO SUBJETIVA — DISPENSA DE CONFERÊNCIA DA DATA DE EMISSÃO DE DOCUMENTOS PESSOAIS (QUAL-DOC-01): Na qualificação das partes e no confronto entre o título apresentado (escrituras públicas, contratos particulares, requerimentos) e os documentos pessoais de identificação anexados ao protocolo (RG, CNH, CIN ou equivalentes), NÃO exija a indicação da data de expedição/emissão do documento e NÃO gere exigência, impedimento ou alerta caso haja divergência entre a data de emissão declarada no título e aquela constante no documento físico ou digital apresentado. Para fins de cumprimento da Especialidade Subjetiva quanto ao documento de identidade, verifique estritamente: (1) a exata coincidência do número do documento; (2) a indicação do órgão expedidor; e (3) a respectiva Unidade da Federação (UF). Estando esses três elementos corretos e convergentes, considere o documento plenamente validado."
     }
   }
 }
