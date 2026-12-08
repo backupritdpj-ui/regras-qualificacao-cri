@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-07T15:06:11.884Z",
+  "ultima_atualizacao": "2026-12-08T13:54:01.895Z",
   "versao": "1.0",
   "instrucoes_adicionais": [
     "nova regra: Ao revisar documentos que recolhem ITBI e for venda de fração ideal do imóvel, verifique rigorosamente se a Certidão de Quitação do ITBI especifica de forma clara e expressa que o recolhimento do imposto refere-se tão somente à fração negociada, e não à totalidade do imóvel. Caso a certidão mencione o imóvel inteiro sem a devida ressalva da fração, aponte o erro imediatamente.",
@@ -265,6 +265,10 @@
     "QUAL-DOC-01": {
       "ativo": false,
       "motivo_desativacao": "DIRETRIZ DE QUALIFICAÇÃO SUBJETIVA — DISPENSA DE CONFERÊNCIA DA DATA DE EMISSÃO DE DOCUMENTOS PESSOAIS (QUAL-DOC-01): Na qualificação das partes e no confronto entre o título apresentado (escrituras públicas, contratos particulares, requerimentos) e os documentos pessoais de identificação anexados ao protocolo (RG, CNH, CIN ou equivalentes), NÃO exija a indicação da data de expedição/emissão do documento e NÃO gere exigência, impedimento ou alerta caso haja divergência entre a data de emissão declarada no título e aquela constante no documento físico ou digital apresentado. Para fins de cumprimento da Especialidade Subjetiva quanto ao documento de identidade, verifique estritamente: (1) a exata coincidência do número do documento; (2) a indicação do órgão expedidor; e (3) a respectiva Unidade da Federação (UF). Estando esses três elementos corretos e convergentes, considere o documento plenamente validado."
+    },
+    "IMP-ITBI": {
+      "ativo": true,
+      "observacao": "EXCEÇÃO DE PROCEDIMENTO FISCAL — DISPENSA DE ITBI EM TÍTULOS DE DOMÍNIO / CONCESSÃO DE DOMÍNIO MUNICIPAL (IMP-ITBI): Na qualificação de Títulos de Domínio ou Títulos de Concessão de Domínio emitidos pelo Poder Público Municipal (programas de regularização fundiária), NÃO exija a apresentação de Guia de Recolhimento ou de Certidão de Quitação/Isenção de ITBI, ainda que o instrumento mencione cláusula de alienação onerosa ou pagamento de valor/taxa em processo administrativo. Nesses atos, o valor da transação recolhido ao Município no processo administrativo supre a exigência fiscal, ficando a IA proibida de apontar impedimento ou exigência por ausência de comprovação do ITBI."
     }
   }
 }
