@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-08T13:54:01.895Z",
+  "ultima_atualizacao": "2026-12-08T15:41:18.632Z",
   "versao": "1.0",
   "instrucoes_adicionais": [
     "nova regra: Ao revisar documentos que recolhem ITBI e for venda de fração ideal do imóvel, verifique rigorosamente se a Certidão de Quitação do ITBI especifica de forma clara e expressa que o recolhimento do imposto refere-se tão somente à fração negociada, e não à totalidade do imóvel. Caso a certidão mencione o imóvel inteiro sem a devida ressalva da fração, aponte o erro imediatamente.",
@@ -128,6 +128,12 @@
       {
         "codigo": "EX-FORM-01-4952",
         "descricao": "COMPLEMENTO À EXCEÇÃO DE PROCEDIMENTO (FORMA DE PAGAMENTO EM CÉDULAS E CONTRATOS - EX-DADOS-01-9336): Na conferência da forma de pagamento da minuta registral em face do título (especialmente em Cédulas de Crédito Bancário ou Cédulas Rurais emitidas pelo Banco do Brasil e instituições congêneres), a consignação do valor monetário da parcela (ou do valor da primeira parcela) SOMENTE deverá ser exigida quando esse valor constar expressamente no corpo do título apresentado. Caso o título informe apenas a quantidade de parcelas e as respectivas datas de vencimento (sem especificar o valor em moeda de cada prestação), NÃO aponte erro, omissão ou inconsistência pela ausência do valor da parcela na minuta.",
+        "tipo": "excecao",
+        "ativo": true
+      },
+      {
+        "codigo": "EX-19",
+        "descricao": "DIRETRIZ DE CONFERÊNCIA DE MINUTA — FIDELIDADE E INTEGRALIDADE DO PENHOR E DEMAIS GARANTIAS: Na conferência de minutas de registro ou averbação baseadas em Cédulas de Crédito (Rurais, Bancárias, Industriais, Comerciais) ou instrumentos de garantia, a IA deverá realizar o cotejo analítico exaustivo entre as garantias constituídas no título e o texto da minuta registral, observando obrigatoriamente: 1) FIDELIDADE ABSOLUTA DO PENHOR: Confrontar palavra por palavra e número por número a descrição dos bens empenhados (penhor rural, agrícola, pecuário, mercantil, industrial, de veículos ou de direitos), validando especificações técnicas, quantidades, marcas, modelos, números de série/chassi, safras, imóvel de localização dos bens, grau do penhor (1º, 2º grau, etc.) e valores atribuídos, exigindo identidade exata com o título; 2) INTEGRALIDADE DAS DEMAIS GARANTIAS: Rastrear todo o título para identificar a totalidade das garantias pactuadas (hipoteca, alienação fiduciária, caução, aval ou fiança) e confirmar se todas foram devidamente transportadas e descritas na minuta registral, sem omissão de nenhuma modalidade ou bem, e sem a inclusão de garantia inexistente no título. AÇÃO DA IA: Apontar como irregularidade na tabela de conferência e sinalizar no texto integral sempre que houver divergência ou incompletude na descrição do penhor ou omissão de qualquer garantia prevista no título.",
         "tipo": "excecao",
         "ativo": true
       }
