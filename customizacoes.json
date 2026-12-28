@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-28T14:59:41.710Z",
+  "ultima_atualizacao": "2026-12-28T17:54:18.531Z",
   "versao": "1.0",
   "instrucoes_adicionais": [
     "nova regra: Ao revisar documentos que recolhem ITBI e for venda de fração ideal do imóvel, verifique rigorosamente se a Certidão de Quitação do ITBI especifica de forma clara e expressa que o recolhimento do imposto refere-se tão somente à fração negociada, e não à totalidade do imóvel. Caso a certidão mencione o imóvel inteiro sem a devida ressalva da fração, aponte o erro imediatamente.",
@@ -282,6 +282,10 @@
     "IMP-ITBI": {
       "ativo": true,
       "observacao": "EXCEÇÃO DE PROCEDIMENTO FISCAL — DISPENSA DE ITBI EM TÍTULOS DE DOMÍNIO / CONCESSÃO DE DOMÍNIO MUNICIPAL (IMP-ITBI): Na qualificação de Títulos de Domínio ou Títulos de Concessão de Domínio emitidos pelo Poder Público Municipal (programas de regularização fundiária), NÃO exija a apresentação de Guia de Recolhimento ou de Certidão de Quitação/Isenção de ITBI, ainda que o instrumento mencione cláusula de alienação onerosa ou pagamento de valor/taxa em processo administrativo. Nesses atos, o valor da transação recolhido ao Município no processo administrativo supre a exigência fiscal, ficando a IA proibida de apontar impedimento ou exigência por ausência de comprovação do ITBI."
+    },
+    "AL-CAR-01": {
+      "ativo": true,
+      "observacao": "DIRETRIZ DE ESPECIALIDADE OBJETIVA RURAL — DIVERGÊNCIA ACENTUADA DE ÁREA NO CAR (AL-CAR-01 / SO-02): Na qualificação de títulos envolvendo imóveis rurais, confronte obrigatoriamente a área total declarada no Recibo de Inscrição do Imóvel Rural no CAR com a área total (ou área remanescente atualizada) constante na matrícula: 1) DIVERGÊNCIA ALTA (SUPERIOR A 10%) OU CAR SOBRE FRAÇÃO IDEAL: Sempre que a diferença entre a área do CAR e a área da matrícula for superior a 10% (para mais ou para menos), ou quando se constatar que o CAR foi cadastrado apenas sobre cota-parte/fração ideal e não sobre a totalidade do imóvel matriculado, classifique a pendência obrigatoriamente como EXIGÊNCIA (Saneamento Objetivo - SO-02), determinando a retificação do CAR para espelhar a integralidade da matrícula (ou a prévia retificação administrativa de área da matrícula, se for o caso); 2) DIVERGÊNCIA LEVE (ATÉ 10%): Quando a variação de área for igual ou inferior a 10%, resultante da medição georreferenciada por imagem de satélite no SICAR, NÃO gere exigência impeditiva, limitando-se a registrar ALERTA informativo ao conferente caso a diferença seja relevante."
     }
   }
 }
